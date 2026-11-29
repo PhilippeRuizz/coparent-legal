@@ -1,13 +1,17 @@
 {
-  "version": "2026-10-21-v4",
+  "version": "2026-11-29-v1",
   "sections": [
     {
       "title": "Responsable et portée",
-      "body": "Responsable du traitement : Philippe Ruiz, 25 rue himalia, Juvignac 34990, France. Assistance : coparent.appcontact@gmail.com. Contact RGPD : coparent.appcontact@gmail.com. Notice du 21 octobre 2026, version 2026-10-21-v4, applicable aux traitements de la V1 lors de sa mise en service. Le contact reste accessible sans compte. La présente information est distincte de l’acceptation des CGU et ne sollicite aucun consentement général."
+      "body": "Responsable du traitement : Philippe Ruiz, 25 rue himalia, Juvignac 34990, France. Assistance : coparent.appcontact@gmail.com. Contact RGPD : coparent.appcontact@gmail.com. Notice du 29 novembre 2026, version 2026-11-29-v1. Les passages sur Google et Apple s’appliquent lorsque ces modes de connexion sont proposés. Le contact reste accessible sans compte. La présente information est distincte de l’acceptation des CGU et ne sollicite aucun consentement général."
     },
     {
       "title": "Données et origine",
       "body": "Vous fournissez l’e-mail, le mot de passe transmis à l’authentification, le prénom et les éléments de profil choisis. Les parents renseignent le foyer et les informations utiles aux fonctions utilisées : identité/profil des enfants, naissance si renseignée, photos de profil, garde, lieux saisis, agenda/événements, dépenses, pensions déclaratives, notes, dossiers, fichiers et justificatifs. Les fichiers comprennent noms choisis et source, type, taille, métadonnées, aperçu et original ; ils peuvent conserver des métadonnées internes. La signature utilise le destinataire, le tracé intégré au PDF, les dates et empreintes original/signé. Le service produit aussi identifiants, décisions/historique, invitations, préférences, jetons push et diagnostics nécessaires. L’assistance traite vos messages et réponses. Les services techniques peuvent traiter IP, horodatages, erreurs et métadonnées de connexion pour leur fonctionnement et leur sécurité. Aucune collecte GPS continue, vente de documents ou mesure publicitaire du contenu n’est proposée."
+    },
+    {
+      "title": "Connexion Google et Apple",
+      "body": "Si vous choisissez Google ou Apple pour vous connecter, Supabase reçoit l’identifiant fourni par le prestataire, l’adresse e-mail vérifiée et, lorsque le prestataire les transmet, des informations de profil dont le prénom. Si vous choisissez Masquer mon adresse e-mail avec Apple, l’adresse peut être une adresse relais Apple. Coparent utilise ces données pour créer, authentifier ou associer le compte que vous choisissez et en sécuriser l’accès. Google et Apple traitent la demande de connexion selon leurs propres politiques. Le mot de passe de votre compte Google ou Apple ne transite pas par Coparent. Les contenus de votre foyer ne sont pas transmis à ces prestataires pour l’authentification. Coparent conserve côté serveur un jeton Apple chiffré pour retirer l’autorisation lors de la suppression du compte. Le jeton est effacé avec le compte Auth. Une nouvelle vérification Google ou Apple peut être nécessaire lors d’une demande de suppression."
     },
     {
       "title": "Mesure facultative des ouvertures",
@@ -55,7 +59,7 @@
     },
     {
       "title": "Suppression du compte et départ",
-      "body": "La demande dans les paramètres vérifie le mot de passe ; l’assistance reste joignable après perte ou fermeture du compte. Le serveur retire les accès concernés et distingue périmètre exclusif et données partagées/protégées. Une suppression exclusive traite les données et fichiers puis le compte Auth ; en cas de droits d’autres personnes ou de preuves, un examen humain décide suppression, minimisation, limitation ou conservation justifiée. Les références historiques restantes peuvent être pseudonymisées. Un dossier en cours de suppression conserve seulement l’inventaire nécessaire à sa reprise jusqu’à résolution, puis ce manifeste est retiré. La réception d’une demande n’est pas un effacement accompli. Les nettoyages locaux prévus ne rappellent pas toutes les copies exportées ni les anciens liens porteurs encore valides. Un départ ne résilie pas Apple ; une annulation d’abonnement seule ne supprime pas automatiquement le foyer."
+      "body": "La demande dans les paramètres vérifie votre identité par votre mot de passe Coparent ou par une nouvelle vérification auprès de Google ou Apple. Lorsqu’un jeton Apple est disponible, le serveur demande sa révocation avant de supprimer le compte Auth. Si aucun jeton n’est disponible, Coparent poursuit la suppression et vous indique comment retirer l’autorisation depuis les réglages Apple ; l’assistance reste joignable après perte ou fermeture du compte. Le serveur retire les accès concernés et distingue périmètre exclusif et données partagées/protégées. Une suppression exclusive traite les données et fichiers puis le compte Auth ; en cas de droits d’autres personnes ou de preuves, un examen humain décide suppression, minimisation, limitation ou conservation justifiée. Les références historiques restantes peuvent être pseudonymisées. Un dossier en cours de suppression conserve seulement l’inventaire nécessaire à sa reprise jusqu’à résolution, puis ce manifeste est retiré. La réception d’une demande n’est pas un effacement accompli. Les nettoyages locaux prévus ne rappellent pas toutes les copies exportées ni les anciens liens porteurs encore valides. Un départ ne résilie pas Apple ; une annulation d’abonnement seule ne supprime pas automatiquement le foyer."
     },
     {
       "title": "Sécurité et limites",
