@@ -1,9 +1,9 @@
 {
-  "version": "2026-11-29-v1",
+  "version": "2026-12-02-v1",
   "sections": [
     {
       "title": "Responsable et portée",
-      "body": "Responsable du traitement : Philippe Ruiz, 25 rue himalia, Juvignac 34990, France. Assistance : coparent.appcontact@gmail.com. Contact RGPD : coparent.appcontact@gmail.com. Notice du 29 novembre 2026, version 2026-11-29-v1. Les passages sur Google et Apple s’appliquent lorsque ces modes de connexion sont proposés. Le contact reste accessible sans compte. La présente information est distincte de l’acceptation des CGU et ne sollicite aucun consentement général."
+      "body": "Responsable du traitement : Philippe Ruiz, 25 rue himalia, Juvignac 34990, France. Assistance : coparent.appcontact@gmail.com. Contact RGPD : coparent.appcontact@gmail.com. Notice du 2 décembre 2026, version 2026-12-02-v1. Les passages sur Google et Apple s’appliquent lorsque ces modes de connexion sont proposés. Le contact reste accessible sans compte. La présente information est distincte de l’acceptation des CGU et ne sollicite aucun consentement général."
     },
     {
       "title": "Données et origine",
@@ -15,7 +15,7 @@
     },
     {
       "title": "Mesure facultative des ouvertures",
-      "body": "Coparent prévoit une mesure interne des ouvertures pour comprendre la fréquentation de l’application et améliorer le service. Tant que cette mesure n’est pas proposée à votre compte, aucune ouverture n’est enregistrée à cette fin. Si elle devient disponible, elle restera facultative et sera activée uniquement avec votre consentement spécifique, que vous pourrez retirer à tout moment aussi simplement que vous l’avez donné. Le refus ou le retrait ne change ni votre accès à Coparent ni vos droits d’abonnement. Le journal contiendra uniquement l’identifiant de votre compte, la plateforme de l’application (iOS ou Android), la date et l’heure de la dernière ouverture ou utilisation constatée ce jour-là. Ces données seront hébergées par Supabase pour le compte de Coparent, purgées automatiquement après une fenêtre maximale de 120 jours civils dans la base active et utilisées pour des statistiques agrégées accessibles à l’administration habilitée. La mesure exclut les contenus familiaux, la localisation et les identifiants publicitaires ou matériels. Vous pouvez exercer vos droits auprès de coparent.appcontact@gmail.com."
+      "body": "Coparent propose une mesure interne des ouvertures de l’application pour comprendre sa fréquentation et améliorer le service. Elle est facultative et n’est activée qu’avec votre consentement spécifique, que vous pouvez retirer à tout moment dans les réglages aussi simplement que vous l’avez donné. Le refus ou le retrait ne change ni votre accès à Coparent ni vos droits d’abonnement. Sont enregistrées, rattachées à votre compte : la date et l’heure de chaque ouverture de l’application, c’est-à-dire un lancement ou un retour au premier plan après plusieurs minutes d’absence, la plateforme (iOS ou Android) et, pour chaque jour d’utilisation, l’heure de la dernière utilisation constatée. Les actualisations de session, les tâches en arrière-plan et la navigation dans l’application ne sont pas comptées comme des ouvertures. Ces données sont hébergées par Supabase pour le compte de Coparent. Elles servent aux statistiques de fréquentation et peuvent être consultées compte par compte, avec votre prénom et votre adresse e-mail, uniquement par l’administration habilitée de Coparent. Le détail des ouvertures est supprimé automatiquement après 90 jours et le relevé quotidien après 120 jours civils dans la base active. Le retrait du consentement efface les données de mesure de votre compte. Un accord donné à la version précédente de cette mesure, limitée au relevé quotidien, ne couvre pas le détail des ouvertures : celui-ci ne commence qu’après votre accord à la présente version. La mesure exclut les contenus familiaux, la localisation et les identifiants publicitaires ou matériels. Vous pouvez exercer vos droits auprès de coparent.appcontact@gmail.com."
     },
     {
       "title": "Compte, service et abonnement : base contractuelle",
