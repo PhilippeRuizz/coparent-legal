@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; connect-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Household invitation · Coparent</title>
+<style>
+*{box-sizing:border-box}body{font:17px/1.65 system-ui;margin:0;background:#f6f7fa;color:#1d2b3c}main{max-width:680px;margin:auto;padding:32px 22px}h1{line-height:1.2}section{margin:24px 0;padding:22px;background:white;border:1px solid #e4e7ed;border-radius:20px}a{color:#315ea8;overflow-wrap:anywhere}nav{display:flex;flex-wrap:wrap;gap:16px}.code{display:block;font:600 18px/1.6 ui-monospace,monospace;overflow-wrap:anywhere;user-select:all;margin:16px 0}.button,button{display:inline-block;min-height:44px;max-width:100%;padding:10px 18px;margin:6px 6px 6px 0;border-radius:12px;border:1px solid #dce2eb;background:#fff;color:#315ea8;font:600 16px/1.5 system-ui;text-decoration:none;cursor:pointer}.primary{color:#fff;background:#315ea8;border-color:#315ea8}small{display:block;color:#5e6876}footer{margin-top:32px}[hidden]{display:none!important}
+</style>
+<style>
+main{overflow-wrap:anywhere}nav>a{min-width:0;max-width:100%}section ol{padding-inline-start:1.35em}section li{overflow-wrap:anywhere}
+</style>
+<script src="invite.js" defer></script>
+</head>
+<body><main>
+<nav aria-label="Navigation"><a href="index.html">Coparent</a><a href="support.html">Support</a><a id="language" lang="fr">Français</a></nav>
+<h1>Join your household in Coparent</h1>
+<p>The other parent invited you. You can review the household in the app before joining.</p>
+<p id="invalid" role="alert" hidden>This link has no valid code. Ask the other parent to resend the full invitation.</p>
+<div id="invitation" hidden>
+<section><h2>Your invitation code</h2><p>Save this code before installing the app.</p>
+<code class="code" id="code"></code><button id="copy" type="button">Copy code</button><p id="copy-status" role="status" aria-live="polite"></p>
+<small>This private, single-use invitation is valid for 30 days. A new link replaces the old one. Coparent checks that the invitation is valid before you join.</small></section>
+<section><h2>Already have Coparent?</h2><a id="open" class="button primary">Open Coparent</a><p>Your invitation is kept while you sign in or create an account.</p></section>
+<section><h2>Need to install Coparent?</h2><ol><li>Copy the code or keep your invitation message.</li><li>Install Coparent from the App Store on iPhone or iPad, or from Google Play on Android. Choose the link for your device below.</li><li>Create an account or sign in, then choose <strong>Join a household</strong>.</li><li>Paste the code in <strong>Invitation code</strong> and confirm the household shown.</li></ol>
+<a id="store" class="button primary" hidden>Download on the App Store</a><p id="store-pending">Keep your invitation until the App Store link is available here.</p>
+<a id="play-store" class="button primary" hidden>Get it on Google Play</a><p id="play-store-pending">The Google Play link is temporarily unavailable. Keep your invitation.</p>
+<p>After installing, you can come back here and tap Open Coparent. Installing the app does not pass along the code.</p></section>
+</div>
+<noscript><p>Turn on JavaScript to see the code, or copy it from the other parent’s message.</p></noscript>
+<footer><nav aria-label="Legal information"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="support.html">Support</a></nav></footer>
+</main></body></html>
